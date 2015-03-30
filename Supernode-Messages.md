@@ -10,6 +10,6 @@ Upon connection to another supernode this message is sent to establish the ident
 
 ### Fields
 
-| name | description | Type | Example | required |
+| Name | Description | Type | Example | required |
 | ---- | ----------- | ---- | ------- | -------- |
-| name | Name of the node. | String | Node 1 | true |
+| `name` | Name of the node. | `String` | Node 1 | true |
