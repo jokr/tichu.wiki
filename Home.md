@@ -1,7 +1,0 @@
-This document describes the requirements and a planned implementation of a software system designed to play the card game Tichu with other players over a network. The system is built with a distributed architecture that uses many peer-to-peer design. This makes the system highly available, scalable and fault tolerant without the need of a expensive infrastructure.
-
-The system can be split into two distinct parts: (1) A matchmaking infrastructure that provides the player with options on how to find other players and form a match; and (2) the actual implementation of the game with one simple graphical interface.
-
-The first part is accomplished with a set of supernodes that can handle a certain number of ordinary nodes (clients). These ordinary nodes each indicate their status (e.g. searching for a match) to the supernode which then communicate this to the other supernode in order to form a match of four players.
-Once four players are matched and have accepted the match, they can be segregated from the network and communicate directly with each other. In this network of four nodes one node is elected as a leader via bully algorithm. The leader performs a small set of actions that are easily accomplished on one single node (e.g. shuffling a deck). Most parts of the game can be accomplished by local computation and message passing to the other nodes.
-Game actions are committed to a local file that allows them to recover the game state completely on their own if a failure occurs.
