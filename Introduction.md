@@ -1,10 +1,10 @@
-# Purpose of this document
+## Purpose of this document
 
 This document describes the requirements of a distributed, peer-to-peer card game platform for the game Tichu. It further outlines the system architecture and design as well as the methodological approach to build such a system.
 
 This document is based on the [initial project proposal video](https://www.youtube.com/watch?v=7ArkhKH8MoQ).
 
-# Scope of this document
+## Scope of this document
 
 This introduction provides an overview of the game implemented (Tichu). The game leads directly to the required features and functionality of the system. In addition to the game mechanics itself, the system must provide an infrastructure for players to find other players as well as basic communication methods.
 
